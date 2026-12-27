@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+runtime/
+public/assets/incentive/
+# 非商业测试授权的同人立绘与背景，只留本地，别跟着仓库发布出去
+public/assets/fate/
+
+# Local game installation, archives and play logs
+/3DMGAME-Fate_Stay_Night.CHS.Green/
+/3DMGAME-Fate_Stay_Night.CHS.Green.rar
+/_gamelog/
+.env.*
+!.env.example
+__pycache__/

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>冬木圣杯战争</title>
+  <link rel="stylesheet" href="/css/game.css">
+</head>
+<body>
+  <div id="frame">
+    <section id="title-screen">
+      <img class="bg" src="/assets/fate/bg/night_town.png" alt="">
+      <div class="veil"></div>
+      <header class="brand">
+        <p class="eyebrow">TEST SCENARIO</p>
+        <h1>冬木圣杯战争</h1>
+        <p class="sub">十二条结局，与一条自由之境</p>
+      </header>
+      <nav class="menu">
+        <button type="button" id="btn-new">新的故事</button>
+        <button type="button" id="btn-continue">继续</button>
+        <button type="button" id="btn-previous" class="hidden">继续上一局</button>
+        <button type="button" id="btn-load-title">读取记录</button>
+        <button type="button" id="btn-codex">结局一览</button>
+        <button type="button" id="btn-config-title">设定</button>
+        <button type="button" id="btn-models">模型</button>
+      </nav>
+      <p id="mode-label" class="mode-label"></p>
+      <p class="credit">非商业测试。立绘与背景取自圣杯战争，正文为原创。</p>
+    </section>
+
+    <section id="play-screen" class="hidden">
+      <img id="bg" alt="">
+      <div id="sprites"></div>
+      <div class="veil play-veil"></div>
+      <img id="cg" class="hidden" alt="">
+      <p id="incentive-banner" class="hidden"></p>
+      <div id="hud">
+        <span id="chapter-label"></span>
+        <span id="place-label"></span>
+        <span id="seal-label"></span>
+        <span id="phase-label"></span>
+      </div>
+      <div id="meters">
+        <p class="meter"><span id="event-meter-label"></span><b><i id="event-meter-fill"></i></b></p>
+      </div>
+      <div id="rails"></div>
+      <div id="notice" class="hidden"></div>
+      <p id="next-step" class="hidden"></p>
+      <div id="choices"></div>
+      <div id="guides"></div>
+      <form id="composer">
+        <input id="player-input" maxlength="200" autocomplete="off" placeholder="输入你要做的事，或想说的话">
+        <button type="submit" id="act-btn">行动</button>
+      </form>
+      <div id="box">
+        <div id="hints"></div>
+        <div id="nameplate" class="hidden"></div>
+        <p id="line"></p>
+        <i id="caret" class="hidden"></i>
+      </div>
+      <div id="toolbar">
+        <button type="button" id="btn-skip-image" class="hidden">跳过插画等待</button>
+        <button type="button" id="btn-auto">自动</button>
+        <button type="button" id="btn-skip">快进</button>
+        <button type="button" id="btn-log">回想</button>
+        <button type="button" id="btn-diary">日记</button>
+        <button type="button" id="btn-map">地图</button>
+        <button type="button" id="btn-save">存档</button>
+        <button type="button" id="btn-load">读档</button>
+        <button type="button" id="btn-qsave">快存</button>
+        <button type="button" id="btn-qload">快读</button>
+        <button type="button" id="btn-config">设定</button>
+        <button type="button" id="btn-title">标题</button>
+      </div>
+    </section>
+
+    <div id="overlay" class="hidden">
+      <div id="panel">
+        <header>
+          <h2 id="panel-title"></h2>
+          <button type="button" id="panel-close">关闭</button>
+        </header>
+        <div id="panel-body"></div>
+      </div>
+    </div>
+
+    <div id="ending" class="hidden">
+      <div class="ending-card">
+        <p id="ending-kicker">结局</p>
+        <h2 id="ending-title"></h2>
+        <p id="ending-blurb"></p>
+        <button type="button" id="ending-close">回到标题</button>
+      </div>
+    </div>
+
+    <div id="modal" class="hidden">
+      <div class="modal-card">
+        <h2>需要充值</h2>
+        <p id="modal-text"></p>
+        <button type="button" id="modal-close">知道了</button>
+      </div>
+    </div>
+
+    <div id="toast" class="hidden"></div>
+  </div>
+  <script src="/js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0b0f16"/>
+  <rect width="1280" height="180" fill="#101620"/>
+  <g fill="#141b26">
+    <rect x="0" y="180" width="300" height="380"/>
+    <rect x="320" y="150" width="280" height="410"/>
+    <rect x="620" y="190" width="300" height="370"/>
+    <rect x="940" y="160" width="340" height="400"/>
+  </g>
+  <g stroke="#1e2836" stroke-width="4" fill="none">
+    <path d="M20 180v380M40 180v380M60 180v380M80 180v380M100 180v380M120 180v380M140 180v380M160 180v380M180 180v380M200 180v380M220 180v380M240 180v380M260 180v380M280 180v380"/>
+    <path d="M340 150v410M360 150v410M380 150v410M400 150v410M420 150v410M440 150v410M460 150v410M480 150v410M500 150v410M520 150v410M540 150v410M560 150v410M580 150v410"/>
+    <path d="M640 190v370M660 190v370M680 190v370M700 190v370M720 190v370M740 190v370M760 190v370M780 190v370M800 190v370M820 190v370M840 190v370M860 190v370M880 190v370M900 190v370"/>
+  </g>
+  <g fill="#1c2431">
+    <rect x="330" y="240" width="240" height="60"/>
+    <rect x="640" y="300" width="240" height="50"/>
+  </g>
+  <g fill="#2a3546" opacity="0.8">
+    <rect x="1010" y="250" width="80" height="300" rx="8"/>
+    <rect x="1110" y="250" width="80" height="300" rx="8"/>
+  </g>
+  <rect x="1000" y="230" width="200" height="26" fill="#3a2a22"/>
+  <rect y="560" width="1280" height="160" fill="#11161f"/>
+  <rect y="552" width="1280" height="10" fill="#1f2836"/>
+  <g fill="#1b2534" opacity="0.9">
+    <ellipse cx="240" cy="640" rx="180" ry="16"/>
+    <ellipse cx="700" cy="660" rx="220" ry="14"/>
+    <ellipse cx="1120" cy="650" rx="150" ry="12"/>
+  </g>
+</svg>
